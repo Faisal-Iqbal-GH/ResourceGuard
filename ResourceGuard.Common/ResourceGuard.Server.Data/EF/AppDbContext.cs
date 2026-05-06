@@ -11,18 +11,7 @@ namespace ResourceGuard.Server.Data;
         }
 
     // Sample DbSet - replace with your actual entities
-    //public DbSet<Product> Products { get; set; }
-
-    //protected override void OnModelCreating(ModelBuilder modelBuilder)
-    //{
-    //    base.OnModelCreating(modelBuilder);
-
-    //    // Configure your entities here
-    //    modelBuilder.Entity<Product>(entity =>
-    //    {
-    //        entity.Property(e => e.Price).HasColumnType("decimal(18,2)");
-    //    });
-    //}
+    public DbSet<Product> Products { get; set; }
 
     // Registering your 10 Entities
     public DbSet<SystemSetting> SystemSettings { get; set; }
@@ -39,6 +28,12 @@ namespace ResourceGuard.Server.Data;
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         base.OnModelCreating(modelBuilder);
+
+        // Configure your entities here
+        modelBuilder.Entity<Product>(entity =>
+        {
+            entity.Property(e => e.Price).HasColumnType("decimal(18,2)");
+        });
 
         // 1. Configure Decimal Precision for accurate auditing
         // This ensures 4 decimal places for ingredients (e.g., 0.0001 kg)
