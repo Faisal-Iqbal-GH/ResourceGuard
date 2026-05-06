@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="ResourceGuard.Server.Data.EF.Entities.ProductComponent">
+    <Position X="2" Y="0.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AABCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAA=</HashCode>
+      <FileName>EF\Entities\ProductComponent.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResourceGuard.Server.Data.EF.Entities.ProductionOrder">
+    <Position X="9" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACABBEBAAAAAAAAAAAAAAAEAAAAAAAQAAACgAAAAA=</HashCode>
+      <FileName>EF\Entities\ProductionOrder.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResourceGuard.Server.Data.EF.Entities.Recipe">
+    <Position X="6.5" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACACAAAAAAAAAAAAAAACAAIAAAAAAAAAAIAAAAAgA=</HashCode>
+      <FileName>EF\Entities\Recipe.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResourceGuard.Server.Data.EF.Entities.RecipeIngredient">
+    <Position X="11" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAIAAAgAABAAAAAAAAAAAAAAAAAAAACAAAAAA=</HashCode>
+      <FileName>EF\Entities\RecipeIngredient.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResourceGuard.Server.Data.EF.Entities.Resource">
+    <Position X="3.5" Y="3.25" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAACIAAAAAAAAAEAAAAAAAQAgAAAAAAAAAAAEAAAAAA=</HashCode>
+      <FileName>EF\Entities\Resource.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResourceGuard.Server.Data.EF.Entities.ResourceIssuance">
+    <Position X="9.25" Y="4.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACgABAAAACAAAAAAAAAAAAAAABAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>EF\Entities\ResourceIssuance.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResourceGuard.Server.Data.EF.Entities.ResourceStock">
+    <Position X="6" Y="5.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAYAAAgAAAAgAAAAAAAAAEQAAAAAAAAAAAAAA=</HashCode>
+      <FileName>EF\Entities\ResourceStock.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResourceGuard.Server.Data.EF.Entities.SystemSetting">
+    <Position X="5.25" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAACAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>EF\Entities\SystemSetting.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResourceGuard.Server.Data.EF.Entities.UnitOfMeasure">
+    <Position X="11.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAABAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>EF\Entities\UnitOfMeasure.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ResourceGuard.Server.Data.EF.Entities.Worker">
+    <Position X="13" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACABAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>EF\Entities\Worker.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

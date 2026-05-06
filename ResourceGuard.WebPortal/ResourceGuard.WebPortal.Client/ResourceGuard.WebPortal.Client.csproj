@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.BlazorWebAssembly">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <NoDefaultLaunchSettingsFile>true</NoDefaultLaunchSettingsFile>
+    <StaticWebAssetProjectMode>Default</StaticWebAssetProjectMode>
+  </PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Authentication" Version="10.0.0" />
+		<PackageReference Include="Microsoft.Extensions.Http" Version="10.0.0" />
+	</ItemGroup>
+
+  <!-- UI Framework Packages -->
+  
+
+  
+
+  
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\ResourceGuard.Platform\ResourceGuard.Client.Shared\ResourceGuard.Client.Shared.csproj" />
+    <ProjectReference Include="..\..\ResourceGuard.Platform\ResourceGuard.Razor\ResourceGuard.Razor.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Razor">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\ResourceGuard.Base\ResourceGuard.Framework\ResourceGuard.Framework.csproj" />
+	<ProjectReference Include="..\ResourceGuard.Client.Shared\ResourceGuard.Client.Shared.csproj" />
+    <ProjectReference Include="..\ResourceGuard.ServiceContracts\ResourceGuard.ServiceContracts.csproj" />
+  </ItemGroup>
+
+  <!-- UI Framework Packages -->
+  
+
+  
+
+  
+
+</Project>

@@ -1,0 +1,106 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33723.286
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ResourceGuard.Base", "ResourceGuard.Base", "{6C3BA331-0469-4967-8FAC-1AB6BF01FAE3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ResourceGuard.Platform", "ResourceGuard.Platform", "{4E37D3E9-06C0-4932-B723-A1BCC30BDF91}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ResourceGuard.Common", "ResourceGuard.Common", "{0C7CBE84-80A2-41CC-BA77-7A1E1C92240F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ResourceGuard.WebPortal", "ResourceGuard.WebPortal", "{5AB941F1-95B5-4E44-9208-351AA08AFC11}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceGuard.WebPortal", "ResourceGuard.WebPortal\ResourceGuard.WebPortal\ResourceGuard.WebPortal.csproj", "{3908D09E-27F4-4400-B050-6313E199465D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceGuard.WebPortal.Client", "ResourceGuard.WebPortal\ResourceGuard.WebPortal.Client\ResourceGuard.WebPortal.Client.csproj", "{DC68FA19-1726-44D7-B417-1CD7BC23EE17}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceGuard.ServiceDefaults", "ResourceGuard.ServiceDefaults\ResourceGuard.ServiceDefaults.csproj", "{9914F2C4-A8F5-455E-A123-A3923295D3F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceGuard.Framework", "ResourceGuard.Base\ResourceGuard.Framework\ResourceGuard.Framework.csproj", "{10CEB516-3760-4084-8C34-3D21947F6ED4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceGuard.SliceFactory", "ResourceGuard.SliceFactory\ResourceGuard.SliceFactory.csproj", "{78A9EBF8-77E9-4D44-BFD6-A3E46E5F63A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceGuard.Server.Data", "ResourceGuard.Common\ResourceGuard.Server.Data\ResourceGuard.Server.Data.csproj", "{272E3446-2941-49B4-AA3A-0E549DB1BC5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceGuard.Client.Shared", "ResourceGuard.Platform\ResourceGuard.Client.Shared\ResourceGuard.Client.Shared.csproj", "{6878CE8E-6DEB-4C53-8045-AE97F679354C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceGuard.Razor", "ResourceGuard.Platform\ResourceGuard.Razor\ResourceGuard.Razor.csproj", "{C0EEBC60-8709-4BAA-A69C-4F50C79E5D83}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceGuard.Server.DataServices", "ResourceGuard.Platform\ResourceGuard.Server.DataServices\ResourceGuard.Server.DataServices.csproj", "{EE47DF72-D06B-4227-BBBF-B4B6733E66A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceGuard.ServiceContracts", "ResourceGuard.Platform\ResourceGuard.ServiceContracts\ResourceGuard.ServiceContracts.csproj", "{6E78EE54-93D5-4B2E-8631-17043A4040B6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceGuard.WebAPI", "ResourceGuard.WebAPI\ResourceGuard.WebAPI.csproj", "{4261A6F1-01FD-4E98-8117-E2AFB52E3389}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ResourceGuard.Common", "ResourceGuard.Common\ResourceGuard.Common\ResourceGuard.Common.csproj", "{C4A2A6E2-2B8E-4C68-9665-1A4F43E234A9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3908D09E-27F4-4400-B050-6313E199465D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3908D09E-27F4-4400-B050-6313E199465D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3908D09E-27F4-4400-B050-6313E199465D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3908D09E-27F4-4400-B050-6313E199465D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DC68FA19-1726-44D7-B417-1CD7BC23EE17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC68FA19-1726-44D7-B417-1CD7BC23EE17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC68FA19-1726-44D7-B417-1CD7BC23EE17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC68FA19-1726-44D7-B417-1CD7BC23EE17}.Release|Any CPU.Build.0 = Release|Any CPU
+		{10CEB516-3760-4084-8C34-3D21947F6ED4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10CEB516-3760-4084-8C34-3D21947F6ED4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10CEB516-3760-4084-8C34-3D21947F6ED4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10CEB516-3760-4084-8C34-3D21947F6ED4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78A9EBF8-77E9-4D44-BFD6-A3E46E5F63A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78A9EBF8-77E9-4D44-BFD6-A3E46E5F63A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78A9EBF8-77E9-4D44-BFD6-A3E46E5F63A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78A9EBF8-77E9-4D44-BFD6-A3E46E5F63A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C4A2A6E2-2B8E-4C68-9665-1A4F43E234A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C4A2A6E2-2B8E-4C68-9665-1A4F43E234A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C4A2A6E2-2B8E-4C68-9665-1A4F43E234A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C4A2A6E2-2B8E-4C68-9665-1A4F43E234A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{272E3446-2941-49B4-AA3A-0E549DB1BC5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{272E3446-2941-49B4-AA3A-0E549DB1BC5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{272E3446-2941-49B4-AA3A-0E549DB1BC5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{272E3446-2941-49B4-AA3A-0E549DB1BC5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6E78EE54-93D5-4B2E-8631-17043A4040B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6E78EE54-93D5-4B2E-8631-17043A4040B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6E78EE54-93D5-4B2E-8631-17043A4040B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6E78EE54-93D5-4B2E-8631-17043A4040B6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE47DF72-D06B-4227-BBBF-B4B6733E66A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE47DF72-D06B-4227-BBBF-B4B6733E66A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE47DF72-D06B-4227-BBBF-B4B6733E66A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE47DF72-D06B-4227-BBBF-B4B6733E66A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6878CE8E-6DEB-4C53-8045-AE97F679354C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6878CE8E-6DEB-4C53-8045-AE97F679354C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6878CE8E-6DEB-4C53-8045-AE97F679354C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6878CE8E-6DEB-4C53-8045-AE97F679354C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C0EEBC60-8709-4BAA-A69C-4F50C79E5D83}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0EEBC60-8709-4BAA-A69C-4F50C79E5D83}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0EEBC60-8709-4BAA-A69C-4F50C79E5D83}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0EEBC60-8709-4BAA-A69C-4F50C79E5D83}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4261A6F1-01FD-4E98-8117-E2AFB52E3389}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4261A6F1-01FD-4E98-8117-E2AFB52E3389}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4261A6F1-01FD-4E98-8117-E2AFB52E3389}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4261A6F1-01FD-4E98-8117-E2AFB52E3389}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9914F2C4-A8F5-455E-A123-A3923295D3F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9914F2C4-A8F5-455E-A123-A3923295D3F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9914F2C4-A8F5-455E-A123-A3923295D3F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9914F2C4-A8F5-455E-A123-A3923295D3F1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{10CEB516-3760-4084-8C34-3D21947F6ED4} = {6C3BA331-0469-4967-8FAC-1AB6BF01FAE3}
+		{C4A2A6E2-2B8E-4C68-9665-1A4F43E234A9} = {0C7CBE84-80A2-41CC-BA77-7A1E1C92240F}
+		{272E3446-2941-49B4-AA3A-0E549DB1BC5F} = {0C7CBE84-80A2-41CC-BA77-7A1E1C92240F}
+		{6E78EE54-93D5-4B2E-8631-17043A4040B6} = {4E37D3E9-06C0-4932-B723-A1BCC30BDF91}
+		{EE47DF72-D06B-4227-BBBF-B4B6733E66A5} = {4E37D3E9-06C0-4932-B723-A1BCC30BDF91}
+		{6878CE8E-6DEB-4C53-8045-AE97F679354C} = {4E37D3E9-06C0-4932-B723-A1BCC30BDF91}
+		{C0EEBC60-8709-4BAA-A69C-4F50C79E5D83} = {4E37D3E9-06C0-4932-B723-A1BCC30BDF91}
+		{3908D09E-27F4-4400-B050-6313E199465D} = {5AB941F1-95B5-4E44-9208-351AA08AFC11}
+		{DC68FA19-1726-44D7-B417-1CD7BC23EE17} = {5AB941F1-95B5-4E44-9208-351AA08AFC11}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A52002F0-DD65-40CC-B443-AB046ED67BB9}
+	EndGlobalSection
+EndGlobal
